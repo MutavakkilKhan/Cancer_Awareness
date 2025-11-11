@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Cancer Awareness & Support</title>
+	<meta name="description" content="Learn, support, and connect. Cancer Awareness & Support.">
+
+	<!-- Fonts & styles -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+	<!-- Site Header -->
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="#home">Cancer Awareness &amp; Support</a>
+			<nav class="site-nav" aria-label="Primary navigation">
+				<a href="#home">Home</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="home">
+		<!-- Hero / Landing section -->
+		<section class="hero" role="banner" aria-label="Awareness banner">
+			<img
+				class="hero-image"
+				src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1600&auto=format&fit=crop"
+				alt="Pink ribbon symbolizing cancer awareness">
+
+			<div class="hero-overlay">
+				<div class="hero-content">
+					<div class="hero-badges">
+						<span class="pill pill--accent">Support Circle</span>
+						<span class="pill pill--soft">Early Detection Matters</span>
+					</div>
+					<h1>Together We Raise Awareness</h1>
+					<p>Short reads, a listening ear, and a place to reach out for support.</p>
+					<a class="btn" href="#contact">Get In Touch</a>
+					<div class="hero-meta" aria-label="Awareness impact highlights">
+						<div class="hero-stat">
+							<span class="hero-stat__value">24/7</span>
+							<span class="hero-stat__label">Listening support</span>
+						</div>
+						<div class="hero-stat">
+							<span class="hero-stat__value">1.5M+</span>
+							<span class="hero-stat__label">Stories shared</span>
+						</div>
+						<div class="hero-stat">
+							<span class="hero-stat__value">120</span>
+							<span class="hero-stat__label">Partner clinics</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Overview cards -->
+		<section class="intro">
+			<div class="container intro-inner">
+				<h2>Learn, Support, Connect</h2>
+				<p>
+					Cancer affects millions of families. Awareness helps with early detection, compassionate support,
+					and informed decisions. Explore resources, share hope, and contact us if you need guidance.
+				</p>
+
+				<div class="info-grid">
+					<article class="card">
+						<h3>Awareness</h3>
+						<p>Know the signs, screening options, and prevention strategies.</p>
+					</article>
+					<article class="card">
+						<h3>Support</h3>
+						<p>Find encouragement and practical help for patients and caregivers.</p>
+					</article>
+					<article class="card">
+						<h3>Community</h3>
+						<p>Connect with people walking a similar journey and share resources.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Real-time widgets -->
+		<section class="realtime" aria-live="polite">
+			<div class="container">
+				<h2>Right Now</h2>
+				<div class="realtime-items">
+					<div class="card clock">
+						<h3>Local Time</h3>
+						<p id="clock" class="clock-time" aria-label="Current time">--:--:--</p>
+					</div>
+					<div class="card tip">
+						<h3>Health Tip</h3>
+						<p id="tip" aria-label="Health tip">Loading…</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact form -->
+		<section id="contact" class="contact">
+			<div class="container contact-inner">
+				<h2>Contact Us</h2>
+				<p>No backend required — this form validates entirely in your browser.</p>
+
+				<form id="contactForm" novalidate>
+					<div class="form-row">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" placeholder="Your full name" required>
+						<small class="error" id="nameError" aria-live="polite"></small>
+					</div>
+
+					<div class="form-row">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" placeholder="you@example.com" required>
+						<small class="error" id="emailError" aria-live="polite"></small>
+					</div>
+
+					<div class="form-row">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+						<small class="error" id="messageError" aria-live="polite"></small>
+					</div>
+
+					<button class="btn" type="submit">Send Message</button>
+					<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>&copy; <span id="year"></span> Cancer Awareness &amp; Support. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="./script.js"></script>
+</body>
+</html>
+
+
